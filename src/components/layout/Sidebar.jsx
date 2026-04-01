@@ -18,6 +18,13 @@ export default function Sidebar({ setSection }) {
       >
         📋 Checklist
       </button>
+
+      <button
+        onClick={() => setSection("faculty")}
+        className="w-full p-3 rounded-lg bg-purple-500/10 hover:bg-purple-500/30"
+      >
+        📋 Faculty
+      </button>
     </div>
   );
 }
